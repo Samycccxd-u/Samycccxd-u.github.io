@@ -1,2 +1,0 @@
-# Cuando Google te apruebe, cambia la línea de abajo por la tuya (cambia el número pub- por el tuyo) y quita el #
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
