@@ -25,3 +25,10 @@ PASO A PASO
 5) El código fuente real (el que se edita) es znakey.html, no jugar/index.html.
    jugar/index.html es ese mismo juego pero con el código protegido para que no se copie
    fácil; cada vez que cambies znakey.html, pídeme que regenere jugar/index.html.
+6) EVENTOS Y CÓDIGOS EN VIVO: edita evento.json (en la raíz, al lado de index.html) y
+   súbelo a GitHub. El juego lo revisa solo cada ~25 s, sin que nadie recargue la página.
+     "aviso": un texto para mostrar como banner arriba (déjalo "" para no mostrar nada).
+     "codigos": lista de códigos de monedas, por ejemplo:
+       { "codigo": "NAVIDAD2026", "monedas": 500 }
+   Puedes agregar varios códigos en la lista. Esto no sirve para el código de modo dev
+   (ese se queda fijo y en secreto dentro de znakey.html).
